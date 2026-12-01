@@ -1,2 +1,14 @@
-# Marionette-Mockup
-UI mockup for https://github.com/TuringSoftware/Marionette.git
+# Marionette UI Mockup
+
+Open `MarionetteMockup.xcodeproj` in **Xcode 27.2 or newer**, select the **MarionetteMockup** scheme and an iOS 26+ iPhone or iPad simulator, then press **⌘R**. The bundle contains Apple’s JSON `project.xcproj` format, with a single app target and a synchronized source folder. New files inside `MarionetteMockup/` are picked up automatically. No generator, packages, or signing account are needed for the simulator.
+
+- Tap a computer to open a simulated session. The controls are all in the navigation bar and use system overflow. In Settings → Appearance → Toolbar, drag optional items to reorder them or remove them and add them back later. Tap the box at the top of Appearance to open an interactive preview. Settings renders its thumbnail offscreen from the session view on first display, without opening the interactive preview. The bitmap is keyed to the session appearance, ordered toolbar tools, default input and viewport. The interactive preview edits those values; it is never screenshotted. No substitute for the iOS keyboard is drawn. In laptop posture the extra-keys bar starts 8 pt below the horizontal fold, on the keyboard half. In flat and book postures it follows the docked keyboard instead. In the interactive preview, touch and hold **Show Toolbar** to close without leaving Immersive Mode. Disconnect and Immersive Mode are fixed. Long-press the input button to choose the native keyboard, Mac keyboard, or trackpad. Swipe the extra-keys row to reach the function and navigation keys. Tap the highlighted toolbar input button to hide the keyboard. In Immersive Mode, **Show Toolbar** sits in the extra-keys bar when the system keyboard is up, and floats over the desktop otherwise. Showing the toolbar leaves the keyboard open.
+- Compare **Studio Mac** (Use Original) with **MacBook Pro** (Resize to Fit). Open the system keyboard or rotate the device to see the difference between scaling a fixed desktop and resizing the workspace itself.
+- Tap **+** to see nearby sample computers. Select one to review a prefilled form, or tap **Add Other…** for the blank configuration form. The **?** button in the add screen opens Screen Sharing help. Adding returns you to the saved library without connecting.
+- Long-press a saved card to edit, duplicate, or delete it. The library’s gear button opens Settings, where you can find **SSH Keys** and the **Support Us** row in the About section. The Mockup section can restore the original cards or hide the nearby examples in the add picker.
+
+All edits are in memory. There is no remote connection, network discovery, authentication, clipboard access, file transfer, key storage, or purchasing. The desktop art and all computer/file names are samples.
+
+Start with `LibraryView.swift` for the home layout, `MockData.swift` for sample content, `ComputerEditor.swift` for the form, and `SessionView.swift` / `DemoDesktop.swift` for the session.
+
+Visual reference: [Marionette by Turing Software](https://github.com/TuringSoftware/Marionette/tree/58ffa33a95c893ead69d785b72685b3265c16631). This is a standalone recreation and does not require the upstream repository.
